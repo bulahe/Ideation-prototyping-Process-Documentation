@@ -4,9 +4,11 @@ title: Creative Inquiry
 project: creative-inquiry
 project_order: 7
 project_date: 2026-11-30
+project_additional_dates:
+  - 2026-12-02
 nav_title: Creative Inquiry
-description: Three weeks of group field research in DUMBO, followed by an individual creative inquiry.
-week: Weeks 1–3 / Group research
+description: DUMBO field research, a shared AR installation with found litter hanging from a freestanding rack, and an earlier multi-user AR prototype informing the technical foundation.
+week: Weeks 1–4 / Research & prototyping
 title_lead: Creative
 title_accent: Inquiry
 ---
@@ -15,7 +17,7 @@ title_accent: Inquiry
 
 Our group began in DUMBO, looking at the relationships between people, the waterfront, and the environment. Over three weeks, we returned to the site, observed how people used it, documented materials and litter, and spoke with visitors.
 
-These observations opened several possible directions. The next stage will be developed individually, building on this shared research.
+These observations opened several possible directions. I am now developing an individual concept: a freestanding AR rack displaying the kinds of litter I observed, with the possibility of multiple people hanging objects together.
 
 </div>
 
@@ -23,7 +25,7 @@ These observations opened several possible directions. The next stage will be de
   <a href="#week-1">Week 1 · Starting questions</a>
   <a href="#week-2">Week 2 · Field research</a>
   <a href="#week-3">Week 3 · Emerging directions</a>
-  <a href="#individual">Individual inquiry</a>
+  <a href="#individual">Week 4 · Concept &amp; foundations</a>
 </nav>
 
 <section class="work" id="week-1" markdown="1">
@@ -267,10 +269,57 @@ The research left us with several possible paths: the sensory experience of wate
 </section>
 
 <section class="work" id="individual" markdown="1">
-<div class="work-label"><h2>Next stage <span>Individual inquiry</span></h2></div>
+<div class="work-label"><h2>Week 4 <span>Individual inquiry · December 2</span></h2></div>
 <div class="notes" markdown="1">
 
-The first three weeks form our shared research foundation. From this point, I will develop my inquiry individually. This section will document the direction I choose, further research, experiments, and iterations as the work develops.
+### A shared AR rack for found litter
+
+Building on our group research, I began with the idea of a Christmas tree decorated with the kinds of litter I noticed in DUMBO. I have since simplified the form into a standing coat rack: a slender pole with hooks at different heights, giving each discarded object its own space.
+
+AR would bring the rack into a home, with the possibility of several people hanging digital versions of found litter together. I want to explore what happens when something usually discarded becomes something we deliberately choose and display.
+
+</div>
+
+<div class="inquiry-concept-pair">
+<figure class="process-figure">
+  <a href="assets/images/concept-home.png"><img src="assets/images/concept-home.png" width="1536" height="1024" alt="AI-generated original concept of an AR Christmas tree decorated with discarded bottles, cups, and wrappers in a home" loading="lazy"></a>
+  <figcaption>Initial concept — a Christmas tree decorated with found litter. AI-generated visualization.</figcaption>
+</figure>
+<figure class="process-figure">
+  <a href="assets/images/concept-coat-rack-v1.png"><img src="assets/images/concept-coat-rack-v1.png" width="1536" height="1024" alt="AI-generated concept of a slender wooden AR coat rack with discarded bottles, a cup, a can, and wrappers hanging from staggered hooks, viewed through a phone in a home" loading="lazy"></a>
+  <figcaption>Revised concept — a standing rack with individual hooks for found litter. AI-generated visualization.</figcaption>
+</figure>
+</div>
+
+<div class="notes" markdown="1">
+
+### This week: establishing the technical foundation
+
+My focus this week is checking the foundations for the experience: placing digital objects in a physical room, interacting with them, and supporting more than one participant. I am revisiting a multi-user AR prototype I made previously as a starting point for this work.
+
+The recording below presents phone and headset views side by side, with simple virtual objects and selection feedback. It documents earlier prototype work; the standing rack and hanging litter are the new concept I want to build on top of that foundation.
+
+</div>
+
+<figure class="process-figure inquiry-prototype">
+  <video id="inquiry-ar-prototype" controls playsinline preload="metadata" poster="assets/images/multi-user-ar-poster.jpg" width="1280" height="720" aria-label="Earlier multi-user AR prototype showing phone and headset views">
+    <source src="assets/video/multi-user-ar-prototype.webm" type="video/webm">
+    <source src="assets/video/multi-user-ar-prototype.mp4" type="video/mp4">
+    Your browser does not support embedded video. <a href="assets/video/multi-user-ar-prototype.mp4">Open the prototype recording</a>.
+  </video>
+  <figcaption>Earlier multi-user AR prototype — <em>spatial Layer</em>. Phone and headset views shown side by side, approximately 12 seconds.</figcaption>
+</figure>
+<div class="video-actions">
+  <button type="button" data-video="inquiry-ar-prototype">Play video</button>
+  <a href="assets/video/multi-user-ar-prototype.mp4">Open video</a>
+  <span role="status" aria-live="polite"></span>
+</div>
+
+<div class="notes" markdown="1">
+
+### Next checks
+
+Before building out the full rack, I want to check whether participants can see an object in a consistent position, whether moving or placing it is reflected for the other participant, and how an object can stay attached to a hook after release. These checks will help establish what can carry over from the earlier prototype and what needs further work.
 
 </div>
 </section>

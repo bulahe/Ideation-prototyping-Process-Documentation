@@ -19,6 +19,11 @@
 .inquiry-grid--textures { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 .project-creative-inquiry .inquiry-grid--textures img { height: 220px; }
 .project-creative-inquiry .inquiry-source { margin: 0 auto 48px; padding-top: 24px; border-top: 1px solid #d9dacf; font-family: inherit; font-size: 14px; }
+.inquiry-concept-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; margin-block: 28px; }
+.project-creative-inquiry .inquiry-concept-pair .process-figure { margin: 0; }
+.project-creative-inquiry .inquiry-concept-pair img { aspect-ratio: 3 / 2; object-fit: contain; }
+.inquiry-prototype video { display: block; width: 100%; height: auto; background: #171815; }
+@media(max-width: 700px) { .inquiry-concept-pair { grid-template-columns: 1fr; } }
 .inquiry-visit { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 40px; align-items: start; margin-top: 56px; }
 .project-creative-inquiry .inquiry-visit-copy { margin: 0; max-width: none; }
 .project-creative-inquiry .inquiry-visit-copy h3 { margin: 0 0 20px; }
