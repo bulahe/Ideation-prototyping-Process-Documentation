@@ -23,6 +23,10 @@
 .project-creative-inquiry .inquiry-concept-pair .process-figure { margin: 0; }
 .project-creative-inquiry .inquiry-concept-pair img { aspect-ratio: 3 / 2; object-fit: contain; }
 .inquiry-prototype video { display: block; width: 100%; height: auto; background: #171815; }
+.inquiry-field-pair { display: grid; grid-template-columns: minmax(0, 16fr) minmax(0, 9fr); gap: 24px; align-items: start; margin: 28px 0 40px; }
+.project-creative-inquiry .inquiry-field-pair .process-figure { margin: 0; }
+.project-creative-inquiry .inquiry-field-pair img { width: 100%; height: auto; }
+@media(max-width: 700px) { .inquiry-field-pair { grid-template-columns: 1fr; gap: 16px; } }
 @media(max-width: 700px) { .inquiry-concept-pair { grid-template-columns: 1fr; } }
 .inquiry-visit { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 40px; align-items: start; margin-top: 56px; }
 .project-creative-inquiry .inquiry-visit-copy { margin: 0; max-width: none; }

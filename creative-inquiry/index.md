@@ -270,6 +270,14 @@ The research left us with several possible paths: the sensory experience of wate
 
 <section class="work" id="individual" markdown="1">
 <div class="work-label"><h2>Week 4 <span>Individual inquiry · December 2</span></h2></div>
+<div class="inquiry-field-pair">
+  <figure class="process-figure">
+    <a href="assets/images/week4-litter-closeup.jpg"><img src="assets/images/week4-litter-closeup.jpg" width="2048" height="1536" alt="Discarded plastic cups, bottles, and packaging among waterfront plants and fallen leaves at night" loading="lazy"></a>
+  </figure>
+  <figure class="process-figure">
+    <a href="assets/images/week4-waterfront-bushes.jpg"><img src="assets/images/week4-waterfront-bushes.jpg" width="768" height="1024" alt="Waterfront vegetation behind a low wire fence, with litter among the plants and the river visible beyond" loading="lazy"></a>
+  </figure>
+</div>
 <div class="notes" markdown="1">
 
 ### A shared AR rack for found litter
