@@ -6,9 +6,10 @@ project_order: 7
 project_date: 2026-11-30
 project_additional_dates:
   - 2026-12-02
+  - 2026-12-09
 nav_title: Creative Inquiry
-description: DUMBO field research, a shared AR installation with found litter hanging from a freestanding rack, and an earlier multi-user AR prototype informing the technical foundation.
-week: Weeks 1–4 / Research & prototyping
+description: DUMBO field research, concept explorations, and the development of a shared AR Christmas tree decorated with found litter in SpatialLayer.
+week: Weeks 1–5 / Research & prototyping
 title_lead: Creative
 title_accent: Inquiry
 ---
@@ -17,15 +18,16 @@ title_accent: Inquiry
 
 Our group began in DUMBO, looking at the relationships between people, the waterfront, and the environment. Over three weeks, we returned to the site, observed how people used it, documented materials and litter, and spoke with visitors.
 
-These observations opened several possible directions. I am now developing an individual concept: a freestanding AR rack displaying the kinds of litter I observed, with the possibility of multiple people hanging objects together.
+These observations opened several possible directions. My individual work has developed from Christmas tree and standing-rack concepts into an interactive AR tree in SpatialLayer, where participants can arrange digital litter and see the shared result.
 
 </div>
 
-<nav class="inquiry-contents" aria-label="On this page">
-  <a href="#week-1">Week 1 · Starting questions</a>
-  <a href="#week-2">Week 2 · Field research</a>
-  <a href="#week-3">Week 3 · Emerging directions</a>
-  <a href="#individual">Week 4 · Concept &amp; foundations</a>
+<nav class="capsule-part-nav" aria-label="Creative Inquiry weeks">
+  <a href="#week-1" aria-label="Week 1" aria-current="location"><span class="capsule-nav-dot" aria-hidden="true"></span><span class="capsule-nav-label">Week 1</span></a>
+  <a href="#week-2" aria-label="Week 2"><span class="capsule-nav-dot" aria-hidden="true"></span><span class="capsule-nav-label">Week 2</span></a>
+  <a href="#week-3" aria-label="Week 3"><span class="capsule-nav-dot" aria-hidden="true"></span><span class="capsule-nav-label">Week 3</span></a>
+  <a href="#individual" aria-label="Week 4"><span class="capsule-nav-dot" aria-hidden="true"></span><span class="capsule-nav-label">Week 4</span></a>
+  <a href="#week-5" aria-label="Week 5"><span class="capsule-nav-dot" aria-hidden="true"></span><span class="capsule-nav-label">Week 5</span></a>
 </nav>
 
 <section class="work" id="week-1" markdown="1">
@@ -332,9 +334,110 @@ Before building out the full rack, I want to check whether participants can see 
 </div>
 </section>
 
-<div class="notes inquiry-source" markdown="1">
+<section class="work" id="week-5" markdown="1">
+<div class="work-label"><h2>Week 5 <span>Develop &amp; prototype · December 9</span></h2></div>
 
-Research, photographs, and diagrams selected from our group's [Creative Inquiry Dumbo Figma board](https://www.figma.com/design/zRKgoO4pYDR5Ir0RTXC9iM/Creative-Inquiry-Dumbo). The first three weeks are presented as group work; individual development will be documented separately.
+<div class="notes" markdown="1">
+
+### From a concept to a shared object
+
+This week I developed the idea inside SpatialLayer, my existing shared AR project. I wanted to move beyond an image of decorated litter and test an interaction: choosing an object, placing it on a tree, and seeing that decision appear on another device.
+
+The project still begins with the cups, bottles, and packaging we observed near the waterfront and in the bushes in DUMBO. In Week 4 I explored both a Christmas tree and a standing coat rack. For the working prototype, I returned to the Christmas tree. The coat rack remains a concept exploration, rather than a built version.
 
 </div>
+
+<figure class="process-figure inquiry-prototype">
+  <video id="week5-shared-tree" controls playsinline preload="metadata" poster="assets/images/week5-shared-tree-poster.jpg" width="1600" height="1200" aria-label="Two phone recordings showing shared AR tree decoration and an editing-lock message">
+    <source src="assets/video/week5-shared-tree-editing.mp4" type="video/mp4">
+    Your browser does not support embedded video. <a href="assets/video/week5-shared-tree-editing.mp4">Open the shared-editing recording</a>.
+  </video>
+  <figcaption>Week 5 device recording — two phone views of the shared tree, approximately 19 seconds. The footage also shows the editing-lock message when another participant holds the object.</figcaption>
+</figure>
+<div class="video-actions">
+  <button type="button" data-video="week5-shared-tree">Play video</button>
+  <a href="assets/video/week5-shared-tree-editing.mp4">Open video</a>
+  <span role="status" aria-live="polite"></span>
+</div>
+
+<div class="notes" markdown="1">
+
+### Starting with blocks
+
+Before making the tree, I tested an asset made from a base and three colored blocks. The whole assembly could move, rotate, and scale as one object, while the blocks remained separate parts inside it. Clicking made the blocks rise and retract.
+
+This was a way to test the relationship between an overall object and its interactive parts. The click animation was a local demonstration; it was not saved or synchronized. I then replaced the Featured block example with a tree containing hanging points and six independently selectable pieces of litter.
+
+### Making room for the AR object
+
+The placement tools needed iteration too. Filled blue plane indicators covered too much of the camera view. I changed them to thin white outlines, then moved the option into Mapping & Recovery and left it off by default.
+
+The three-axis arrows were intended to make positioning more precise, but an iPhone recording showed an object flying away during a longer drag. Investigating that recording exposed problems with selecting the arrow, dragging from an almost parallel viewing angle, and older synchronized positions interfering with the local drag. The code was revised in response; a successful build alone could not confirm the physical interaction was fixed.
+
+The phone interface also changed. The entry page became full screen, while the in-room panel was reduced to fit its contents. Rotation and scale moved into Adjustments, with Leave kept accessible outside the additional menus. These changes gave more of the screen back to the object and its surroundings.
+
+### The separate editor did not work as expected
+
+My first decoration interface opened a separate, non-AR 3D editor. I could select a piece of litter, choose a hanging point, and take it down again. I expected this to be easier than decorating through a moving camera.
+
+On the phone, that transition repeatedly caused problems: the scene could report that it was not ready, returning could require localization again, and sometimes I had to leave and re-enter the room. Attempts to recover tracking did not resolve the experience I was having.
+
+I next tried keeping the AR session alive beneath an overlay. A nearly full-screen panel preserved the session, but its opaque background still hid the original tree. Keeping tracking active was only part of the problem; I also needed to keep the object visible while editing it.
+
+### Decorating the same tree in AR
+
+The current interface places Cancel and Done at the top and the decoration tray at the bottom, leaving the original AR tree visible in the middle. Hanging-point markers follow that tree as I move the phone. Selecting an item and tapping a point previews the decoration on the tree itself.
+
+There are two distinct actions: in AR Edit Mode, tapping selects the whole tree for movement, rotation, and scale. Outside that mode, tapping opens its decoration controls. This separates placing the overall object from arranging the objects on it.
+
+The change from a separate editor to controls around the AR view came directly from testing the transition on the phone. It keeps decoration and its spatial result together.
+
+### Sharing changes without overwriting each other
+
+Each placed tree stores its own arrangement of decorations. Two copies of the tree can therefore have different layouts.
+
+Online decoration uses the existing whole-object editing lock. Changes are sent live; Done confirms the saved arrangement, while Cancel restores the arrangement from the start of the edit. Another participant waits while that tree is being edited. The recording above captures both the shared arrangement and the lock feedback, rather than demonstrating unrestricted simultaneous editing.
+
+Offline editing can be saved on the device. Other updated devices can display the saved decoration layout, while the decoration controls are currently implemented on iPhone.
+
+Earlier development checks included 43 server tests covering continuous updates and cancellation rollback. The latest model-loading check and iPhone build also passed. These are engineering checks; they do not establish that spatial tracking, comfort, or every device interaction is reliable.
+
+### Giving the litter a more specific form
+
+I increased the default height of newly placed trees from about 25 cm to about 50 cm. I also replaced placeholder litter with four supplied model types: a crushed soda can, a crushed plastic bottle, a crumpled snack bag, and a banana peel. The six selectable pieces include two bottles and two snack bags.
+
+These shapes make the objects easier to recognize as things that have been used and discarded. The relationship to the field observation depends on their identity as litter, as well as where they are placed.
+
+The litter models are by [Vinish.Dev](https://vinish.dev/free-3d-models/trash-and-litter), used under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). They were scaled, reoriented, and arranged in the tree asset.
+
+### What is still unresolved
+
+When I walk around, the model can still appear to drift. The tree's position is stored relative to the room anchor; it is not intentionally repositioned in front of the camera. I have not yet established whether the remaining movement comes from room tracking, a placement that is floating above the floor, or updates to that particular instance.
+
+My next check is to place the tree and a green reference sphere beside the same floor seam, then walk around them. If both move relative to the seam, that points toward room tracking. If only the tree moves, I can investigate its placement and instance updates more closely. This comparison is planned, not a completed result.
+
+I also want to test whether people understand the two editing modes, whether they notice the other participant's changes, and what meaning they give to decorating a tree with litter. The current recording documents an interaction test, not broader audience feedback.
+
+### Shaping the project story
+
+For the presentation, I am organizing the material around this sequence:
+
+1. The litter observed in DUMBO, including places where it was easy to overlook.
+2. The Christmas tree and coat-rack concept explorations.
+3. The block experiment that tested one object with interactive parts.
+4. The phone tests that changed the decoration interface.
+5. The shared tree recording, followed by the unresolved drift and next tests.
+
+The main development this week was turning the concept into a shared interaction, then letting device testing change how that interaction works.
+
+</div>
+</section>
+
+<div class="notes inquiry-source" markdown="1">
+
+Research, photographs, and diagrams selected from our group's [Creative Inquiry Dumbo Figma board](https://www.figma.com/design/zRKgoO4pYDR5Ir0RTXC9iM/Creative-Inquiry-Dumbo). The first three weeks are group work; Weeks 4 and 5 document my individual development. AI-generated concept images are labeled separately from device recordings.
+
+</div>
+
+<script src="{{ '/assets/js/capsule-navigation.js' | relative_url }}" defer></script>
 
