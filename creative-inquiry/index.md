@@ -8,7 +8,7 @@ project_additional_dates:
   - 2026-12-02
   - 2026-12-09
 nav_title: Creative Inquiry
-description: DUMBO field research, concept explorations, and the development of a shared AR Christmas tree decorated with found litter in SpatialLayer.
+description: DUMBO field research, concept explorations, and the development of a shared AR Christmas tree decorated with found litter.
 week: Weeks 1–5 / Research & prototyping
 title_lead: Creative
 title_accent: Inquiry
@@ -18,7 +18,7 @@ title_accent: Inquiry
 
 Our group began in DUMBO, looking at the relationships between people, the waterfront, and the environment. Over three weeks, we returned to the site, observed how people used it, documented materials and litter, and spoke with visitors.
 
-These observations opened several possible directions. My individual work has developed from Christmas tree and standing-rack concepts into an interactive AR tree in SpatialLayer, where participants can arrange digital litter and see the shared result.
+These observations opened several possible directions. My individual work has developed from Christmas tree and standing-rack concepts into an interactive AR tree, where participants can arrange digital litter and see the shared result.
 
 </div>
 
@@ -317,7 +317,7 @@ The recording below presents phone and headset views side by side, with simple v
     <source src="assets/video/multi-user-ar-prototype.mp4" type="video/mp4">
     Your browser does not support embedded video. <a href="assets/video/multi-user-ar-prototype.mp4">Open the prototype recording</a>.
   </video>
-  <figcaption>Earlier multi-user AR prototype — <em>spatial Layer</em>. Phone and headset views shown side by side, approximately 12 seconds.</figcaption>
+  <figcaption>Earlier multi-user AR prototype. Phone and headset views shown side by side, approximately 12 seconds.</figcaption>
 </figure>
 <div class="video-actions">
   <button type="button" data-video="inquiry-ar-prototype">Play video</button>
@@ -339,9 +339,11 @@ Before building out the full rack, I want to check whether participants can see 
 
 <div class="notes" markdown="1">
 
+I want to bring the overlooked litter from DUMBO into the home, inviting people to decorate a shared AR Christmas tree together.
+
 ### 1. Building the interaction
 
-I brought the DUMBO litter idea into SpatialLayer. I first tested a base with three interactive blocks: one object that could move as a whole, with separate parts inside it. I then replaced the blocks with a Christmas tree and selectable litter.
+I developed the DUMBO litter idea into a shared AR Christmas tree, where people can choose pieces of litter and hang them on the tree.
 
 ### 2. Trying a separate editor
 
@@ -362,6 +364,8 @@ But returning to AR repeatedly failed at relocalization. Sometimes I had to leav
 
 An overlay kept the AR session alive but still covered the tree. For now, I moved the whole decoration process back into AR: choose litter from the bottom tray, tap a hanging point, then save or cancel. I also reduced the placement panels to leave more room for the tree.
 
+<p class="inquiry-decision"><strong>This week's decision</strong><br>Editing outside AR promised easier control, but returning repeatedly failed. For now, decoration stays in the same AR session.</p>
+
 ### 4. Testing the shared tree
 
 The tree is now about 50 cm tall, with six pieces of litter: a crushed can, two bottles, two snack bags, and a banana peel. Changes appear on another device; one participant edits the tree at a time.
@@ -371,11 +375,12 @@ While I am hanging objects, other participants cannot edit the same tree. They c
 </div>
 
 <figure class="process-figure inquiry-prototype">
+  <div class="inquiry-video-roles" aria-label="Recording views"><span>Left · Shared view</span><span>Right · Decoration controls</span></div>
   <video id="week5-shared-tree" controls playsinline preload="metadata" poster="assets/images/week5-shared-tree-poster.jpg" width="1600" height="1200" aria-label="Two phone recordings showing shared AR tree decoration and an editing-lock message">
     <source src="assets/video/week5-shared-tree-editing.mp4" type="video/mp4">
     Your browser does not support embedded video. <a href="assets/video/week5-shared-tree-editing.mp4">Open the shared-editing recording</a>.
   </video>
-  <figcaption>Device recording · Shared tree decoration across two phones. One person edits while the other sees the changes and editing-lock feedback.</figcaption>
+  <figcaption>Device recording · Watch a decoration appear across both views, then look for the editing-lock message: the second participant cannot join the edit yet.</figcaption>
 </figure>
 <div class="video-actions">
   <button type="button" data-video="week5-shared-tree">Play video</button>
@@ -387,16 +392,15 @@ While I am hanging objects, other participants cannot edit the same tree. They c
 
 The litter models are by [Vinish.Dev](https://vinish.dev/free-3d-models/trash-and-litter), under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), with scale, orientation, and arrangement adjusted.
 
-### 5. Next: a less orderly tree
+### 5. What comes next
 
-I want the tree to feel more random and less arranged. Next, I want to explore:
+I want the tree to feel more random and less arranged, with more freedom for everyone contributing. My priorities are:
 
-- **Place freely:** drag and rotate litter instead of choosing fixed hanging points.
-- **Scatter & adjust:** try an irregular arrangement, then adjust individual objects by hand.
-- **Paint with coffee:** brush or smear materials onto the tree, leaving stains alongside the hanging objects.
-- **Decorate together:** let multiple people hang objects on the same tree at the same time. Removing the current one-person editing restriction is a problem I want to solve next.
+1. **Make sharing reliable:** allow people to decorate the same tree at the same time, and investigate the drift when walking around it.
+2. **Place freely:** drag and rotate litter instead of choosing fixed hanging points.
+3. **Explore chance and traces:** try random scattering with manual adjustments, and coffee that can be brushed or smeared onto the tree.
 
-These are interaction ideas to test next.
+These are the next tests, not completed features.
 
 </div>
 
@@ -407,7 +411,7 @@ These are interaction ideas to test next.
 
 <div class="notes" markdown="1">
 
-The tree still drifts when I walk around it. My next stability check is to compare it with a reference sphere beside the same floor seam, alongside testing freer placement and surface painting.
+For the drift test, I will place the tree and a reference sphere beside the same floor seam and compare how they move as I walk around them.
 
 </div>
 </section>

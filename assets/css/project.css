@@ -34,6 +34,8 @@
 .project-creative-inquiry .inquiry-concept-pair .process-figure { margin: 0; }
 .project-creative-inquiry .inquiry-concept-pair img { aspect-ratio: 3 / 2; object-fit: contain; }
 .inquiry-prototype video { display: block; width: 100%; height: auto; background: #171815; }
+.project-creative-inquiry .inquiry-decision { border-left: 3px solid #626e42; padding: 16px 20px; background: #eeeee6; margin-block: 24px; }
+.inquiry-video-roles { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; padding: 12px; background: #eeeee6; color: #525a40; font-size: 12px; text-align: center; }
 .inquiry-field-pair { display: grid; grid-template-columns: minmax(0, 16fr) minmax(0, 9fr); gap: 24px; align-items: start; margin: 28px 0 40px; }
 .project-creative-inquiry .inquiry-field-pair .process-figure { margin: 0; }
 .project-creative-inquiry .inquiry-field-pair img { width: 100%; height: auto; }
