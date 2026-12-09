@@ -339,11 +339,34 @@ Before building out the full rack, I want to check whether participants can see 
 
 <div class="notes" markdown="1">
 
-### From a concept to a shared object
+### 1. Building the interaction
 
-This week I developed the idea inside SpatialLayer, my existing shared AR project. I wanted to move beyond an image of decorated litter and test an interaction: choosing an object, placing it on a tree, and seeing that decision appear on another device.
+I brought the DUMBO litter idea into SpatialLayer. I first tested a base with three interactive blocks: one object that could move as a whole, with separate parts inside it. I then replaced the blocks with a Christmas tree and selectable litter.
 
-The project still begins with the cups, bottles, and packaging we observed near the waterfront and in the bushes in DUMBO. In Week 4 I explored both a Christmas tree and a standing coat rack. For the working prototype, I returned to the Christmas tree. The coat rack remains a concept exploration, rather than a built version.
+### 2. Trying a separate editor
+
+The original plan was to tap the AR tree, decorate it in a separate non-AR 3D environment, then return it to the same place in the room. This would make editing easier without keeping the camera aimed at the tree.
+
+But returning to AR repeatedly failed at relocalization. Sometimes I had to leave and re-enter the room.
+
+</div>
+
+<figure class="process-figure inquiry-prototype">
+  <img src="assets/images/week5-non-ar-editor-concept.png" alt="Original UI concept: tap the tree in a room, decorate it in a separate 3D editor with a neutral background and litter tray, then return to AR and relocalize." loading="lazy">
+  <figcaption>AI-generated concept UI · AR → separate 3D editor → return to AR. The return step repeatedly failed in device testing.</figcaption>
+</figure>
+
+<div class="notes" markdown="1">
+
+### 3. Moving back into AR
+
+An overlay kept the AR session alive but still covered the tree. For now, I moved the whole decoration process back into AR: choose litter from the bottom tray, tap a hanging point, then save or cancel. I also reduced the placement panels to leave more room for the tree.
+
+### 4. Testing the shared tree
+
+The tree is now about 50 cm tall, with six pieces of litter: a crushed can, two bottles, two snack bags, and a banana peel. Changes appear on another device; one participant edits the tree at a time.
+
+While I am hanging objects, other participants cannot edit the same tree. They can see the changes, but must wait for me to finish.
 
 </div>
 
@@ -352,7 +375,7 @@ The project still begins with the cups, bottles, and packaging we observed near 
     <source src="assets/video/week5-shared-tree-editing.mp4" type="video/mp4">
     Your browser does not support embedded video. <a href="assets/video/week5-shared-tree-editing.mp4">Open the shared-editing recording</a>.
   </video>
-  <figcaption>Week 5 device recording — two phone views of the shared tree, approximately 19 seconds. The footage also shows the editing-lock message when another participant holds the object.</figcaption>
+  <figcaption>Device recording · Shared tree decoration across two phones. One person edits while the other sees the changes and editing-lock feedback.</figcaption>
 </figure>
 <div class="video-actions">
   <button type="button" data-video="week5-shared-tree">Play video</button>
@@ -362,73 +385,29 @@ The project still begins with the cups, bottles, and packaging we observed near 
 
 <div class="notes" markdown="1">
 
-### Starting with blocks
+The litter models are by [Vinish.Dev](https://vinish.dev/free-3d-models/trash-and-litter), under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), with scale, orientation, and arrangement adjusted.
 
-Before making the tree, I tested an asset made from a base and three colored blocks. The whole assembly could move, rotate, and scale as one object, while the blocks remained separate parts inside it. Clicking made the blocks rise and retract.
+### 5. Next: a less orderly tree
 
-This was a way to test the relationship between an overall object and its interactive parts. The click animation was a local demonstration; it was not saved or synchronized. I then replaced the Featured block example with a tree containing hanging points and six independently selectable pieces of litter.
+I want the tree to feel more random and less arranged. Next, I want to explore:
 
-### Making room for the AR object
+- **Place freely:** drag and rotate litter instead of choosing fixed hanging points.
+- **Scatter & adjust:** try an irregular arrangement, then adjust individual objects by hand.
+- **Paint with coffee:** brush or smear materials onto the tree, leaving stains alongside the hanging objects.
+- **Decorate together:** let multiple people hang objects on the same tree at the same time. Removing the current one-person editing restriction is a problem I want to solve next.
 
-The placement tools needed iteration too. Filled blue plane indicators covered too much of the camera view. I changed them to thin white outlines, then moved the option into Mapping & Recovery and left it off by default.
+These are interaction ideas to test next.
 
-The three-axis arrows were intended to make positioning more precise, but an iPhone recording showed an object flying away during a longer drag. Investigating that recording exposed problems with selecting the arrow, dragging from an almost parallel viewing angle, and older synchronized positions interfering with the local drag. The code was revised in response; a successful build alone could not confirm the physical interaction was fixed.
+</div>
 
-The phone interface also changed. The entry page became full screen, while the in-room panel was reduced to fit its contents. Rotation and scale moved into Adjustments, with Leave kept accessible outside the additional menus. These changes gave more of the screen back to the object and its surroundings.
+<figure class="process-figure inquiry-prototype">
+  <a href="assets/images/week5-future-interactions.png"><img src="assets/images/week5-future-interactions.png" alt="Three proposed AR interactions: freely drag and rotate litter, scatter an irregular arrangement and adjust it, and paint coffee stains directly onto the tree surface." loading="lazy"></a>
+  <figcaption>AI-generated concept UI · Future directions, not implemented. Select the image to view it larger.</figcaption>
+</figure>
 
-### The separate editor did not work as expected
+<div class="notes" markdown="1">
 
-My first decoration interface opened a separate, non-AR 3D editor. I could select a piece of litter, choose a hanging point, and take it down again. I expected this to be easier than decorating through a moving camera.
-
-On the phone, that transition repeatedly caused problems: the scene could report that it was not ready, returning could require localization again, and sometimes I had to leave and re-enter the room. Attempts to recover tracking did not resolve the experience I was having.
-
-I next tried keeping the AR session alive beneath an overlay. A nearly full-screen panel preserved the session, but its opaque background still hid the original tree. Keeping tracking active was only part of the problem; I also needed to keep the object visible while editing it.
-
-### Decorating the same tree in AR
-
-The current interface places Cancel and Done at the top and the decoration tray at the bottom, leaving the original AR tree visible in the middle. Hanging-point markers follow that tree as I move the phone. Selecting an item and tapping a point previews the decoration on the tree itself.
-
-There are two distinct actions: in AR Edit Mode, tapping selects the whole tree for movement, rotation, and scale. Outside that mode, tapping opens its decoration controls. This separates placing the overall object from arranging the objects on it.
-
-The change from a separate editor to controls around the AR view came directly from testing the transition on the phone. It keeps decoration and its spatial result together.
-
-### Sharing changes without overwriting each other
-
-Each placed tree stores its own arrangement of decorations. Two copies of the tree can therefore have different layouts.
-
-Online decoration uses the existing whole-object editing lock. Changes are sent live; Done confirms the saved arrangement, while Cancel restores the arrangement from the start of the edit. Another participant waits while that tree is being edited. The recording above captures both the shared arrangement and the lock feedback, rather than demonstrating unrestricted simultaneous editing.
-
-Offline editing can be saved on the device. Other updated devices can display the saved decoration layout, while the decoration controls are currently implemented on iPhone.
-
-Earlier development checks included 43 server tests covering continuous updates and cancellation rollback. The latest model-loading check and iPhone build also passed. These are engineering checks; they do not establish that spatial tracking, comfort, or every device interaction is reliable.
-
-### Giving the litter a more specific form
-
-I increased the default height of newly placed trees from about 25 cm to about 50 cm. I also replaced placeholder litter with four supplied model types: a crushed soda can, a crushed plastic bottle, a crumpled snack bag, and a banana peel. The six selectable pieces include two bottles and two snack bags.
-
-These shapes make the objects easier to recognize as things that have been used and discarded. The relationship to the field observation depends on their identity as litter, as well as where they are placed.
-
-The litter models are by [Vinish.Dev](https://vinish.dev/free-3d-models/trash-and-litter), used under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). They were scaled, reoriented, and arranged in the tree asset.
-
-### What is still unresolved
-
-When I walk around, the model can still appear to drift. The tree's position is stored relative to the room anchor; it is not intentionally repositioned in front of the camera. I have not yet established whether the remaining movement comes from room tracking, a placement that is floating above the floor, or updates to that particular instance.
-
-My next check is to place the tree and a green reference sphere beside the same floor seam, then walk around them. If both move relative to the seam, that points toward room tracking. If only the tree moves, I can investigate its placement and instance updates more closely. This comparison is planned, not a completed result.
-
-I also want to test whether people understand the two editing modes, whether they notice the other participant's changes, and what meaning they give to decorating a tree with litter. The current recording documents an interaction test, not broader audience feedback.
-
-### Shaping the project story
-
-For the presentation, I am organizing the material around this sequence:
-
-1. The litter observed in DUMBO, including places where it was easy to overlook.
-2. The Christmas tree and coat-rack concept explorations.
-3. The block experiment that tested one object with interactive parts.
-4. The phone tests that changed the decoration interface.
-5. The shared tree recording, followed by the unresolved drift and next tests.
-
-The main development this week was turning the concept into a shared interaction, then letting device testing change how that interaction works.
+The tree still drifts when I walk around it. My next stability check is to compare it with a reference sphere beside the same floor seam, alongside testing freer placement and surface painting.
 
 </div>
 </section>
