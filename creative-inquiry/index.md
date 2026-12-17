@@ -7,9 +7,10 @@ project_date: 2026-11-30
 project_additional_dates:
   - 2026-12-02
   - 2026-12-09
+  - 2026-12-16
 nav_title: Creative Inquiry
-description: DUMBO field research, concept explorations, and the development of a shared AR Christmas tree decorated with found litter.
-week: Weeks 1–5 / Research & prototyping
+description: From litter hidden in DUMBO’s bushes to two 3D editors for decorating a shared AR tree and building sculptures from digital trash.
+week: Weeks 1–6 / Research & prototyping
 title_lead: Creative
 title_accent: Inquiry
 ---
@@ -18,7 +19,9 @@ title_accent: Inquiry
 
 Our group began in DUMBO, looking at the relationships between people, the waterfront, and the environment. Over three weeks, we returned to the site, observed how people used it, documented materials and litter, and spoke with visitors.
 
-These observations opened several possible directions. My individual work has developed from Christmas tree and standing-rack concepts into an interactive AR tree, where participants can arrange digital litter and see the shared result.
+I kept noticing cups and wrappers caught under bushes. Seeing people decorate Christmas trees gave me the idea of hanging digital litter on a shared AR tree. That experiment led to **Assembly Studio**, a 3D editor for reshaping everyday trash and combining it into sculptures.
+
+[Watch the final film · 4:46](#week-6) &nbsp; · &nbsp; [Read the one-page brief (PDF)](assets/assembly-studio-brief.pdf)
 
 </div>
 
@@ -28,6 +31,7 @@ These observations opened several possible directions. My individual work has de
   <a href="#week-3" aria-label="Week 3"><span class="capsule-nav-dot" aria-hidden="true"></span><span class="capsule-nav-label">Week 3</span></a>
   <a href="#individual" aria-label="Week 4"><span class="capsule-nav-dot" aria-hidden="true"></span><span class="capsule-nav-label">Week 4</span></a>
   <a href="#week-5" aria-label="Week 5"><span class="capsule-nav-dot" aria-hidden="true"></span><span class="capsule-nav-label">Week 5</span></a>
+  <a href="#week-6" aria-label="Week 6"><span class="capsule-nav-dot" aria-hidden="true"></span><span class="capsule-nav-label">Week 6</span></a>
 </nav>
 
 <section class="work" id="week-1" markdown="1">
@@ -416,9 +420,90 @@ For the drift test, I will place the tree and a reference sphere beside the same
 </div>
 </section>
 
+<section class="work" id="week-6" markdown="1">
+<div class="work-label"><h2>Week 6 <span>Assembly Studio</span></h2></div>
+
+<div class="notes" markdown="1">
+
+I could finally hang a can on the tree and watch it appear on another phone. After a few turns, though, I was just choosing another branch. I kept coming back to a question after last week’s feedback from my professor. **What if I could change the can itself?**
+
+</div>
+
+<figure class="process-figure inquiry-prototype">
+  <video id="assembly-studio-film" controls playsinline preload="none" poster="assets/images/assembly-studio.jpg" width="1280" height="720" aria-label="Assembly Studio project film, from fieldwork in DUMBO to a shared AR sculpture">
+    <source src="assets/video/assembly-studio.mp4" type="video/mp4">
+    <a href="assets/video/assembly-studio.mp4">Open the project film</a>
+  </video>
+  <figcaption>Final project film · 4 min 46 sec · The fish on the cover illustrates how the parts fit together. The final scene shows my own sculpture on two phones.</figcaption>
+</figure>
+<div class="video-actions">
+  <button type="button" data-video="assembly-studio-film">Play video</button>
+  <a href="assets/video/assembly-studio.mp4">Open video</a>
+  <a href="assets/assembly-studio-brief.pdf">One-page brief (PDF)</a>
+  <span role="status" aria-live="polite"></span>
+</div>
+
+<div class="notes" markdown="1">
+
+### Two editors, two kinds of control
+
+I returned to the separate 3D editor I had struggled with in Week 5. On a phone, keeping the camera pointed at the tree made it awkward to reach a branch on the other side. I kept the AR session running underneath the editor. Now I can turn the tree on my screen without turning it for anyone else. When I hang a decoration, the other person sees it appear in AR right away.
+
+For my second editor, **Assembly Studio**, I took the tree away. I wanted to see what people would make if they could start with any piece of litter and decide for themselves how the pieces fit together.
+
+</div>
+
+<div class="inquiry-concept-pair">
+<figure class="process-figure">
+  <a href="assets/images/week6-tree.jpg"><img src="assets/images/week6-tree.jpg" width="1280" height="720" loading="lazy" alt="One phone showing the 3D tree editor and another showing the same tree in AR"></a>
+  <figcaption>Christmas Tree Editor · A private viewing angle and shared decorations.</figcaption>
+</figure>
+<figure class="process-figure">
+  <a href="assets/images/week6-studio.jpg"><img src="assets/images/week6-studio.jpg" width="1280" height="720" loading="lazy" alt="Assembly Studio with a can in the upper assembly view and a separate preview below"></a>
+  <figcaption>Assembly Studio · The upper view shows the composition while the lower view isolates one piece.</figcaption>
+</figure>
+</div>
+
+<div class="notes" markdown="1">
+
+### What makes a can feel like a can?
+
+My first attempt at free-form sculpting made the metal feel like clay. I switched to controls based on how I would handle each object. A tap dents the can. Crushing it makes the sides buckle while the rims stay round.
+
+</div>
+
+<figure class="process-figure">
+  <a href="assets/images/week6-materials.jpg"><img src="assets/images/week6-materials.jpg" width="1620" height="540" loading="lazy" alt="Before and after pairs showing a crushed can, oval cap, folded wrapper, bent straw, cut cardboard and trimmed bottle"></a>
+  <figcaption>Six material studies rendered from the prototype. Top row · Can, bottle cap and wrapper. Bottom row · Straw, cardboard and plastic bottle.</figcaption>
+</figure>
+
+<div class="notes" markdown="1">
+
+I can flatten a cap, pleat a wrapper or bend a straw. Cardboard needs a different kind of precision. I can add points along an edge, cut holes and change the thickness independently. For a plastic bottle, I can trim either end, squeeze the sides and adjust the transparency.
+
+### From one piece to a shared sculpture
+
+I pick a material from the bottom tray and shape it in the middle view. Tapping **Add** brings it into the assembly above. I can move pieces along three axes, rotate them and group them. I deliberately let pieces float apart. A gap that looks strange from one angle can disappear when I turn the sculpture.
+
+Saving the project keeps every part editable on my phone. **Save & Add to Library** also creates a single model. When I place it in the shared room, other people can walk around it and see it from their own side.
+
+</div>
+
+<figure class="process-figure inquiry-prototype">
+  <a href="assets/images/week6-shared.jpg"><img src="assets/images/week6-shared.jpg" width="1280" height="720" loading="lazy" alt="Two phone views of the finished sculpture placed in the same room"></a>
+  <figcaption>Final demonstration · Two participants looking at the same sculpture from different positions.</figcaption>
+</figure>
+
+<div class="notes" markdown="1">
+
+Back in DUMBO, I had to look closely to notice the litter under the bushes. In the studio, I found myself looking just as closely at the edge of a cap or the folds in a wrapper. I’d like to give several people the same six materials and see which details catch their attention first.
+
+</div>
+</section>
+
 <div class="notes inquiry-source" markdown="1">
 
-Research, photographs, and diagrams selected from our group's [Creative Inquiry Dumbo Figma board](https://www.figma.com/design/zRKgoO4pYDR5Ir0RTXC9iM/Creative-Inquiry-Dumbo). The first three weeks are group work; Weeks 4 and 5 document my individual development. AI-generated concept images are labeled separately from device recordings.
+Research, photographs, and diagrams selected from our group's [Creative Inquiry Dumbo Figma board](https://www.figma.com/design/zRKgoO4pYDR5Ir0RTXC9iM/Creative-Inquiry-Dumbo). The first three weeks are group work; Weeks 4–6 document my individual development. AI-generated concept images are labeled separately from device recordings.
 
 </div>
 
